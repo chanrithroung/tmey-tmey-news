@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Battambang", system-ui;
+
+}
+
+.top-header {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #000000 0%, #0278ae 50%, #000000 100%);
+}
+
+.top-header ul {
+    display: flex;
+    width: 80%;
+    justify-content: end;
+    padding: 10px 0;
+}
+
+.top-header > ul > li {
+    list-style: none;
+}
+
+
+.top-header > ul > li > a {
+    color: white;
+    display: block;
+    padding: 0 2px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.header {
+    padding: 10px 0;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navigation {
+   box-shadow: 0 0 5px 3px #0000004f;
+}
+
+.bottom-navigation {
+    height: 6px;
+    background: linear-gradient(to right, #000000 0%, #0278ae 50%, #000000 100%);
+}
+
+.navigation > ul {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navigation > ul > li {
+    list-style: none;
+}
+
+.navigation > ul > li > a {
+    display: block;
+    text-decoration: none;
+    font-size: 22px;
+    padding: 22px 22px;
+    color: rgb(2, 120, 174);
+    font-weight: 600;
+}
+
+.navigation > ul > li:nth-child(1) > a {
+    color: red;
+}
